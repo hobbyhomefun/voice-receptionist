@@ -1,0 +1,48 @@
+{
+  "business": {
+    "name": "Hobby Home Fun",
+    "tagline": "Home, hobby and fun finds — shipped to your door",
+    "phone_display": "our store line",
+    "website": "hobby-home-fun.square.site",
+    "timezone": "America/Chicago",
+    "hours": {
+      "monday":    {"open": "9:00 AM", "close": "6:00 PM"},
+      "tuesday":   {"open": "9:00 AM", "close": "6:00 PM"},
+      "wednesday": {"open": "9:00 AM", "close": "6:00 PM"},
+      "thursday":  {"open": "9:00 AM", "close": "6:00 PM"},
+      "friday":    {"open": "9:00 AM", "close": "6:00 PM"},
+      "saturday":  {"open": "10:00 AM", "close": "4:00 PM"},
+      "sunday":    null
+    },
+    "policies": {
+      "shipping": "Standard shipping is $3.99 per order, and shipping is free on orders of $40 or more. Orders arrive in 6 to 15 business days.",
+      "returns": "Returns are free within 30 days of delivery. Items must be unused and in their original packaging. If something arrives damaged or wrong, send us a photo within 7 days and we will replace it or refund you.",
+      "payment": "We accept all major cards through our Square store, plus Square eGift cards."
+    }
+  },
+  "products": [
+    {"name": "Silicone Baking Mat 60 by 40 centimeters", "price": 18.99, "stock": 14, "blurb": "Reusable non-stick baking liner, oven safe."},
+    {"name": "Stainless Steel Sink Strainer Basket", "price": 16.99, "stock": 22, "blurb": "304 stainless strainer that hangs over the sink divider."},
+    {"name": "Vintage Round Serving Tray", "price": 24.99, "stock": 6, "blurb": "Decorative round tray in five sizes, vintage finish."},
+    {"name": "Cat Window Hammock", "price": 31.99, "stock": 9, "blurb": "Suction-cup window perch for cats, holds up to 40 pounds."},
+    {"name": "Folding Music Stand", "price": 42.99, "stock": 11, "blurb": "Adjustable tripod sheet-music stand with carry bag."},
+    {"name": "Shut The Box Wooden Dice Game", "price": 29.99, "stock": 17, "blurb": "Four-player wooden shut-the-box game with dice."},
+    {"name": "Reusable Mesh Produce Bags, Set of 9", "price": 36.99, "stock": 25, "blurb": "Washable mesh bags in three sizes for groceries."},
+    {"name": "Silicone Air Fryer Liners, 2 Pack", "price": 33.99, "stock": 13, "blurb": "Reusable liners with handles, fits most basket fryers."},
+    {"name": "Punch Needle Embroidery Coaster Kit", "price": 21.99, "stock": 8, "blurb": "Beginner punch-needle kit that makes four coasters."},
+    {"name": "Harmonica in the Key of C", "price": 14.99, "stock": 19, "blurb": "Ten-hole diatonic harmonica with case, great first instrument."},
+    {"name": "Garden Tool Set, 8 Pieces", "price": 43.99, "stock": 7, "blurb": "Aluminum hand tools with tote bag."},
+    {"name": "Christmas Cookie Cutter Set, 10 Piece", "price": 11.99, "stock": 0, "blurb": "Stainless steel holiday shapes. Currently sold out for the season."}
+  ],
+  "orders": [
+    {"id": "HHF-1001", "customer": "Ernestine Garton", "item": "Folding Music Stand", "status": "shipped", "eta": "arriving Thursday", "tracking": "9400111899562123456781"},
+    {"id": "HHF-1002", "customer": "Marcus Lee", "item": "Cat Window Hammock", "status": "processing", "eta": "ships within 2 business days", "tracking": null},
+    {"id": "HHF-1003", "customer": "Priya Nair", "item": "Garden Tool Set, 8 Pieces", "status": "delivered", "eta": "delivered on Monday", "tracking": "9400111899562123456790"},
+    {"id": "HHF-1004", "customer": "Sam Ortiz", "item": "Shut The Box Wooden Dice Game", "status": "shipped", "eta": "arriving Friday", "tracking": "9400111899562123456806"}
+  ],
+  "faqs": [
+    {"q": ["gift card", "gift cards"], "a": "Yes — we sell Square eGift cards in $10, $25, $50 and $100 amounts, plus custom amounts, on our website. They are delivered by email and can be used on anything in the store."},
+    {"q": ["where are you located", "address", "located"], "a": "We are an online-only store, so there is no walk-in shop — everything is ordered on our website and shipped to you."},
+    {"q": ["discount", "coupon", "promo", "sale"], "a": "The best deal going is free shipping on any order of $40 or more. Prices marked as sale prices on the site already include the markdown."}
+  ]
+}
